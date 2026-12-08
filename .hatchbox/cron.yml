@@ -1,0 +1,3 @@
+todo_count:
+  schedule: "*/5 * * * *"
+  command: bin/rails runner 'puts "#{Time.current.iso8601} todos=#{Todo.count}"'
